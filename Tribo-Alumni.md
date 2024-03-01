@@ -1,5 +1,3 @@
-# Tribo Alumni
-
 ## Boas vindas
 Bem-vindo à Tribo Alumni, um espaço onde estagiários de diversas áreas se reúnem semanalmente para compartilhar suas experiências, aprendizados e conquistas. Este projeto nasceu da convicção de que o conhecimento é mais valioso quando compartilhado, e que cada membro da nossa tribo traz consigo uma riqueza única de perspectivas e habilidades.
 
